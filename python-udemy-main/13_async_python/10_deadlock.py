@@ -21,3 +21,7 @@ t2 = threading.Thread(target=task2)
 
 t1.start()
 t2.start()
+
+# deadlock can occur if task1 acquires lock_a and task2 acquires lock_b simultaneously,
+# causing both threads to wait indefinitely for each other to release the locks.
+# define deadlock:- a situation in concurrent programming where two or more threads are blocked forever,each waiting for the other to release a resource.
