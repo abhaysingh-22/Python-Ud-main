@@ -13,3 +13,5 @@ for t in threads: t.start()
 for t in threads: t.join()
 
 print("Chai stock: ", chai_stock)
+
+# race condition occurs because multiple threads modify the shared variable `chai_stock` simultaneously without synchronization. and we get different results each time we run the program. and not able to get which thread finishes first./ or doing the work first
