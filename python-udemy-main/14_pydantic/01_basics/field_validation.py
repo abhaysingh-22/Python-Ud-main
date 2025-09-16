@@ -15,7 +15,7 @@ class SignupData(BaseModel):
     password: str
     confirm_password: str
 
-    @model_validator(mode='after')
+    @model_validator(mode='after')  # mode after means after field validation is done
     def password_match(cls, values):
         if values.password != values.confirm_password:
             raise ValueError("Password do not match")
