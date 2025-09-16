@@ -5,7 +5,7 @@ import re
 class Employee(BaseModel):
     id: int
     name: str = Field(
-        ...,
+        ...,    # this is this field is required
         min_length=3,
         max_length=50,
         description="Employee Name",
