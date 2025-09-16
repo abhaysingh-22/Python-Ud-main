@@ -14,7 +14,7 @@ class Employee(BaseModel):
     department: Optional[str] = 'General'
     salary: float = Field(
         ...,
-        ge=10000
+        ge=10000   # greater than or equal to 10000
     )
 
 
