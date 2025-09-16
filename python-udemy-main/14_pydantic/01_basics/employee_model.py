@@ -19,7 +19,7 @@ class Employee(BaseModel):
 
 
 class User(BaseModel):
-    email: str = Field(...,regex=r'')
+    email: str = Field(...,regex=r'')   # this will validate email format when filled
     phone: str = Field(..., regex=r'')
     age: int = Field(
         ...,
@@ -33,3 +33,9 @@ class User(BaseModel):
         le=100,
         description="Discount percentage"
     )
+
+
+# The regex patterns in your code are currently empty (r''), but they would typically contain patterns like:
+
+# Email: r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
+# Phone: r'^\+?1?[-.\s]?\(?([0-9]{3})\)?[-.\s]?([0-9]{3})[-.\s]?([0-9]{4})$'
