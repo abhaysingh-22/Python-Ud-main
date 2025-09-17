@@ -30,4 +30,4 @@ booking = Booking(
 )
 
 print(booking.total_amount)
-print(booking.model_dump())
+print(booking.model_dump())  # this is the computed property by using we can print the details like user_id, room_id, nights and rate_per_nights and the toal_amount
