@@ -36,11 +36,11 @@ user = User(
     tags=["premium", "subscriber"]
 )
 
-python_dict = user.model_dump()
+python_dict = user.model_dump()  # this model dump is used to convert pydantic model to python dict
 print(user)
 print("="*30)
 print(python_dict)
 
-json_str = user.model_dump_json()
+json_str = user.model_dump_json()  # this model dump json is used to convert pydantic model to json string
 print("="*30)
 print(json_str)
