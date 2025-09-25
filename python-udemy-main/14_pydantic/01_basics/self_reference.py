@@ -6,7 +6,7 @@ class Comment(BaseModel):
     content: str
     replies: Optional[List['Comment']] = None
 
-Comment.model_rebuild()
+Comment.model_rebuild()   # Python needs to know what refers to before it can validate the type
 
 
 comment = Comment(
@@ -19,3 +19,8 @@ comment = Comment(
         ])
     ]
 )
+
+# Comment 1: "First comment"
+# ├── Comment 2: "reply 1"
+# └── Comment 3: "reply 2"
+#     └── Comment 4: "nested reply"
